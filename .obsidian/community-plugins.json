@@ -4,6 +4,7 @@
   "url-into-selection",
   "fix-math",
   "git-vault-sync",
-  "obsidian-math-plus",
-  "slash-commander"
+  "slash-commander",
+  "obsidian-desmos",
+  "obsidian-latex-suite"
 ]
